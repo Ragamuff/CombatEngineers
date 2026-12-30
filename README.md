@@ -22,14 +22,11 @@ This is a plugin: code that runs inside the game with the same access to your PC
 
 You need Space Engineers 2 from Steam on Windows, up to date.
 
-1. Download the zip from **Releases** on GitHub (not "Download ZIP" under *Code*, that is the source).
-2. Unzip it into a folder of its own.
-3. Double-click `launch.cmd`. It finds the game through Steam and starts it with the mod.
-4. Start a new world with the scenario **Combat Engineers: Factory**.
+1. Get the [SE2 Plugin Loader](https://se2pl.dev/download), a free community program (not by Keen or by me).
+2. Open the page of [Combat Engineers: Factory](https://se2pl.dev/plugins/combat-engineers), press **Install**, and launch the game from the loader.
+3. In the game, go to **New Game**, then **Worlds**, and start **Combat Engineers: Factory**.
 
-If it can't find Steam, open PowerShell in that folder and run `.\find-game.ps1 -SteamDir "<folder with steam.exe>"` once.
-
-**To play without the mod**, start the game from Steam as usual. **To remove it**, delete the folder. Don't open worlds of the mod without it: its new ores and blocks are missing then.
+**To play without the mod**, turn it off or remove it in the loader. Don't open worlds of the mod without it: its new ores and blocks are missing then.
 
 ## How to play
 
@@ -45,7 +42,7 @@ Press **How to play** in the lobby, or **F1** in the command view. The most impo
 | F10 | editor for your own designs |
 | H | show or hide all key hints |
 
-Every other key and every detail is in [the long description](https://github.com/Ragamuff/CombatEngineers/blob/main/SE2CombatEngineers/README.md) (`DETAILS.md` in the zip).
+Every other key and every detail is in [the long description](https://github.com/Ragamuff/CombatEngineers/blob/main/SE2CombatEngineers/README.md) (`DETAILS.md` if you got the mod as a zip from me).
 
 ## Known limits
 
