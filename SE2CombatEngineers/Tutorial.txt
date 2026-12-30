@@ -1,0 +1,87 @@
+How to play, as the player reads it: button "How to play" in the lobby, and a key in the command view.
+Change anything here, it is built into the plugin with the next build.
+  # starts a chapter, its name is on the button at the left
+  - starts a point of a list
+  {rts-view} and the like become the key the player has for it
+Everything above the first chapter is only for you.
+
+# Welcome
+This is an alpha: work in progress, with bugs and unfinished things. Thank you for trying it!
+Two freight pilots crashed into each other, and each says the other one should have braked. You lead what is left of one side.
+You start with a wreck, some building materials and one commander. Build a base, dig for ore, make people move in, and turn all of it into an army.
+- You win when the commander of the main enemy is dead, or nothing is left of their base.
+- You lose when your own commander dies. Keep them away from the front.
+- The locals (yellow) live nearby and fight everybody. The main enemy lives on the other planet and needs about an hour until the first attack.
+Look at the chapters on the left in any order. {tutorial} opens and closes this window in the command view.
+
+# The view
+{rts-view} switches between the command view from above and the normal view of your commander.
+- W A S D: move. Q / E: turn. Mouse wheel: zoom. Middle mouse: look around.
+- Space / Ctrl: higher and lower, all the way up to space.
+- Left click: select. Drag a box: select several units. Double click: go there.
+- Right click: always means go there, or attack when it is hostile.
+- {center}: back to your commander. {hints}: hide or show the key hints.
+Icons show everything you know about: blue and red for the two pilots, yellow for the locals. You only see enemies that somebody of yours can see, or that a radar finds.
+
+# First steps
+1. Pick an outpost in the bar at the bottom (Population centre) and click on level ground. The first one is free.
+2. A placed building is only a hologram. Select your commander, press Build, then right click the hologram.
+3. Select the finished outpost and train welder and a few grinders and miners. Welders build what you place nearby by themselves.
+4. Take components from the crashed ship and only then grind it down for more resources.
+5. Place manual mining stations on iron, water and coal. They need no electricity, only people. {ores} shows what is in the ground.
+6. Build a boiler house and a steam power plant for electricity, then a smelter and a high furnace for steel.
+7. Build a barracks early. The locals do not wait for long.
+Your starting materials last for a small base. After that you live from what you dig up.
+
+# Buildings
+Buildings cost the parts they are made of. Point at one in the bar to see its price and what is missing.
+- Every building has one purpose. A smelter is not also a power plant.
+- Nearly all need a cargo container and a cargo connector, a power connector, a bed, a toilet and a shower.
+- Buildings take people to work in them, from those who are free in your population.
+- Welders help each other: the more of them, the faster it stands. They also repair what was damaged.
+- {snap} switches snapping on and off. With it, buildings line up so that conveyors fit between them.
+
+# Goods and power
+The Logistics tab has the conveyors: click a connector of one building, then one of another building.
+- Yellow conveyors carry solid goods. Blue ones carry water, oil and steam.
+- The Cable tool in the Power tab connects two power connectors. A power pole takes four cables.
+- Boiler house: water and coal become steam. Steam power plant: steam becomes electricity.
+- Smelters, high furnaces, assemblers and the like work to order: select one, press Production and click what it should make. Shift + click makes 10, right click makes it all the time.
+Steel plates and steel tubes only come from a high furnace. The line at the top shows what you have and what is running out.
+
+# People
+Everybody who works or fights for you comes from your population.
+- A population centre needs water, iron, coal and electricity, later also steel and steam. How much of it arrives is its prosperity.
+- With more prosperity more people move in, and it grows faster: outpost, village, town, city, mega-city.
+- Select it to train militia, miners, welders and grinders.
+- The switches in its window stop it from taking something you need yourself.
+
+# Research
+A research building writes research notes. Select it, press Production to order notes, and pick a topic in the bar.
+- There are five kinds of notes, Mk1 to Mk5. Every topic needs one kind, and better notes need rarer goods.
+- Rifles first: until then a barracks only trains medics.
+- Gatling technology and Rocket technology unlock those weapons on turrets and on crafts, and rocket soldiers.
+- Armed transport and Attack transport unlock transports that carry weapons.
+
+# Units
+- Barracks train soldiers. Garages build vehicles, hangars aircraft, spaceports and space docks spacecraft. All of them need electricity for it.
+- Select such a building and right click the ground: new units go there.
+- The buttons in the window on the right are orders. Press one, then right click the target: Build, Repair, Dig, Load, Embark and so on.
+- Transports with passenger seats carry soldiers: press Embark, then right click the craft.
+- Alt + right click: attack move, they shoot at enemies on the way. Shift + right click: do it afterwards.
+- Medics heal the wounded nearby by themselves.
+
+# Fighting
+- Militia only have pistols. They are good against people and useless against buildings.
+- Riflemen fight people and light crafts, rocket soldiers buildings and heavy crafts.
+- Turret buildings guard your base. They need electricity, conveyors for ammunition, and people.
+- Turrets on crafts shoot by themselves at what is in reach.
+- A message at the top right tells you when somebody is on the way to you. The main enemy lands about 3 km away, five minutes after the message.
+Welders put back what was shot off your buildings, as long as you have the parts.
+
+# Your own designs
+{editor} opens the editor. There you build your own vehicles, ships and buildings block by block.
+- Load opens a design of yours, a vanilla one, or one from the workshop.
+- The list on the right says what your design counts as, and what is missing.
+- Save it, then press Add to hotbar. After that you can build it like everything else.
+- What a craft is called depends on its blocks: a drill makes a mining vehicle, passenger seats a transport, a gatling or rocket weapon an attack craft.

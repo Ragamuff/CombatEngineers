@@ -1,0 +1,62 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Game2Dir Condition="'$(Game2Dir)' == ''">E:\steam\steamapps\common\SpaceEngineers2\Game2</Game2Dir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\SE2CombatEngineers\Mirror.cs" Link="Mirror.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\GridRules.cs" Link="GridRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Steering.cs" Link="Steering.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Pace.cs" Link="Pace.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Piloting.cs" Link="Piloting.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\UnitList.cs" Link="UnitList.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\StrokeText.cs" Link="StrokeText.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\BarSlide.cs" Link="BarSlide.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\ModeTexts.cs" Link="ModeTexts.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\PipeNet.cs" Link="PipeNet.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\BlockTabs.cs" Link="BlockTabs.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\LoadPlanner.cs" Link="LoadPlanner.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\HintFade.cs" Link="HintFade.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\BarLayout.cs" Link="BarLayout.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\DesignGroups.cs" Link="DesignGroups.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\SitePlanner.cs" Link="SitePlanner.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Health.cs" Link="Health.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\EditorBoard.cs" Link="EditorBoard.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\PasteMove.cs" Link="PasteMove.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\GridTree.cs" Link="GridTree.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\OreMap.cs" Link="OreMap.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\OreFields.cs" Link="OreFields.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\OreDefinitions.cs" Link="OreDefinitions.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\BlockCopies.cs" Link="BlockCopies.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\ToolCopies.cs" Link="ToolCopies.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\PopulationRules.cs" Link="PopulationRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Cables.cs" Link="Cables.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\SteamRules.cs" Link="SteamRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\GridSnap.cs" Link="GridSnap.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\ConveyorLine.cs" Link="ConveyorLine.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\SideBar.cs" Link="SideBar.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\GridPicker.cs" Link="GridPicker.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\DebugMenu.cs" Link="DebugMenu.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\UnitGroups.cs" Link="UnitGroups.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Route.cs" Link="Route.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Goods.cs" Link="Goods.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Stores.cs" Link="Stores.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\OpponentRules.cs" Link="OpponentRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Setup.cs" Link="Setup.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Side.cs" Link="Side.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Costs.cs" Link="Costs.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Sight.cs" Link="Sight.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\ResearchRules.cs" Link="ResearchRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Taunts.cs" Link="Taunts.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Tutorial.cs" Link="Tutorial.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\Mining.cs" Link="Mining.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\UnitButtons.cs" Link="UnitButtons.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\ProductionRules.cs" Link="ProductionRules.cs" />
+    <Compile Include="..\..\SE2CombatEngineers\RtsCamera.cs" Link="RtsCamera.cs" />
+    <!-- The game's maths library, used in place. Override with -p:Game2Dir=... -->
+    <Reference Include="$(Game2Dir)\VRage.Library.dll" Private="true" />
+  </ItemGroup>
+</Project>
